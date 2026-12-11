@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="site">
+
+  <!-- PASSWORD SCREEN -->
+  <section class="screen active" id="lockScreen">
+    <div class="lock-card">
+      <p class="tiny-label">a little surprise for you</p>
+      <h1>Unlock My Surprise</h1>
+      <p class="sub">A little something made just for you</p>
+
+      <div class="code-dots" id="codeDots">
+        <span>∆</span><span>∆</span><span>∆</span><span>∆</span>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button data-key="1">1</button>
+        <button data-key="2">2</button>
+        <button data-key="3">3</button>
+        <button data-key="4">4</button>
+        <button data-key="5">5</button>
+        <button data-key="6">6</button>
+        <button data-key="7">7</button>
+        <button data-key="8">8</button>
+        <button data-key="9">9</button>
+        <button class="clear" data-key="clear">⌫</button>
+        <button data-key="0">0</button>
+        <button class="enter" data-key="enter">∆</button>
+      </div>
+
+      <p class="hint" id="lockHint">Hint: the special date (MMDD)</p>
+    </div>
+  </section>
+
+  <!-- SURPRISE MENU -->
+  <section class="screen" id="surpriseScreen">
+    <p class="tiny-label">made with a little love</p>
+    <h1 class="section-title">A Special Surprise</h1>
+    <p class="sub">Which little gift would you like to see? ♡</p>
+
+    <div class="choice-grid">
+      <button class="choice" data-next="galleryScreen">
+        <span class="choice-art">📷</span>
+        <b>Our Memories</b>
+        <small>moments worth keeping</small>
+      </button>
+
+      <button class="choice" data-next="flowersScreen">
+        <span class="choice-art">🌷</span>
+        <b>Flowers for You</b>
+        <small>a little bouquet</small>
+      </button>
+
+      <button class="choice" data-next="mailScreen">
+        <span class="choice-art">✉️</span>
+        <b>Something I Want to Say</b>
+        <small>words from my heart</small>
+      </button>
+    </div>
+
+    <button class="text-button" data-next="galleryScreen">
+      Explore the surprises →
+    </button>
+  </section>
+
+  
+<!-- PHOTO GALLERY -->
+<section class="screen" id="galleryScreen">
+  <p class="tiny-label">collected moments ♡</p>
+  <h1 class="section-title">Our Memories</h1>
+  <p class="sub">Little moments, forever memories.</p>
+
+  <div class="photo-grid">
+
+    <div class="polaroid">
+      <img src="./images/photo1.jpg" alt="Our memory 1">
+      <p>One of my favorites </p>
+    </div>
+
+    <div class="polaroid">
+      <img src="./images/photo2.jpg" alt="Our memory 2">
+      <p>A moment to remember</p>
+    </div>
+
+    <div class="polaroid">
+      <img src="./images/photo3.jpg" alt="Our memory 3">
+      <p>Little happiness </p>
+    </div>
+
+    <div class="polaroid">
+      <img src="./images/photo4.jpg" alt="Our memory 4">
+      <p>Forever in my memories</p>
+    </div>
+
+  </div>
+
+  <div class="nav-row">
+    <button class="soft-button" data-next="surpriseScreen">← Back</button>
+    <button class="pink-button" data-next="flowersScreen">Next ♡</button>
+  </div>
+</section>
+
+<!-- PHOTO LIGHTBOX -->
+<div class="photo-lightbox" id="photoLightbox">
+  <button id="closeLightbox" aria-label="Close">×</button>
+  <img id="lightboxImage" src="" alt="Enlarged memory">
+</div>
+
+
+  <!-- FLOWERS -->
+  <section class="screen" id="flowersScreen">
+    <p class="tiny-label">a gift from the heart</p>
+    <h1 class="section-title">Flowers for you </h1>
+
+    <div class="flower-scene">
+
+      <div class="real-bouquet">
+        <svg class="bouquet-art" viewBox="0 0 420 390"
+             xmlns="http://www.w3.org/2000/svg">
+
+          <defs>
+            <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f8e9c9"/>
+              <stop offset="1" stop-color="#c9a875"/>
+            </linearGradient>
+
+            <radialGradient id="rose" cx="40%" cy="35%">
+              <stop offset="0" stop-color="#ffd0d0"/>
+              <stop offset=".55" stop-color="#df7181"/>
+              <stop offset="1" stop-color="#963e43"/>
+            </radialGradient>
+
+            <radialGradient id="creamRose" cx="40%" cy="35%">
+              <stop offset="0" stop-color="#fff9e9"/>
+              <stop offset=".6" stop-color="#f0d4bd"/>
+              <stop offset="1" stop-color="#c68e78"/>
+            </radialGradient>
+
+            <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8eaa76"/>
+              <stop offset="1" stop-color="#285b3d"/>
+            </linearGradient>
+          </defs>
+
+          <!-- STEMS -->
+          <g class="stems" fill="none" stroke="#47734b"
+             stroke-width="5" stroke-linecap="round">
+            <path d="M205 330 Q190 220 105 105"/>
+            <path d="M205 330 Q205 220 205 80"/>
+            <path d="M205 330 Q235 215 315 110"/>
+            <path d="M205 330 Q170 230 160 160"/>
+            <path d="M205 330 Q260 230 265 165"/>
+          </g>
+
+          <!-- LEAVES -->
+          <g class="leaf-group">
+            <path d="M175 260 Q105 205 115 160 Q175 174 175 260"
+                  fill="url(#leaf)"/>
+            <path d="M175 250 Q145 210 115 160"
+                  fill="none" stroke="#c4d1a3" stroke-width="2"/>
+
+            <path d="M230 265 Q300 205 300 165 Q235 180 230 265"
+                  fill="url(#leaf)"/>
+            <path d="M235 255 Q270 210 300 165"
+                  fill="none" stroke="#c4d1a3" stroke-width="2"/>
+
+            <path d="M190 290 Q130 270 125 230 Q185 230 190 290"
+                  fill="url(#leaf)"/>
+            <path d="M220 290 Q285 260 295 225 Q230 230 220 290"
+                  fill="url(#leaf)"/>
+          </g>
+
+          <!-- ROSE 1 -->
+          <g class="rose rose-one" transform="translate(105 105)">
+            <g fill="#b94f65">
+              <ellipse cy="-17" rx="18" ry="30"/>
+              <ellipse cy="-17" rx="18" ry="30" transform="rotate(60)"/>
+              <ellipse cy="-17" rx="18" ry="30" transform="rotate(120)"/>
+              <ellipse cy="-17" rx="18" ry="30" transform="rotate(180)"/>
+              <ellipse cy="-17" rx="18" ry="30" transform="rotate(240)"/>
+              <ellipse cy="-17" rx="18" ry="30" transform="rotate(300)"/>
+            </g>
+            <circle r="19" fill="url(#rose)"/>
+            <path d="M-9 2 Q-13 -13 0 -17 Q13 -12 8 1 Q3 10 -9 2"
+                  fill="#8e3448"/>
+            <path d="M-5 -2 Q-3 -10 5 -9"
+                  fill="none" stroke="#f8b4bc" stroke-width="3"/>
+          </g>
+
+          <!-- ROSE 2 -->
+          <g class="rose rose-two" transform="translate(205 80)">
+            <g fill="#f0c8ae">
+              <ellipse cy="-18" rx="19" ry="31"/>
+              <ellipse cy="-18" rx="19" ry="31" transform="rotate(60)"/>
+              <ellipse cy="-18" rx="19" ry="31" transform="rotate(120)"/>
+              <ellipse cy="-18" rx="19" ry="31" transform="rotate(180)"/>
+              <ellipse cy="-18" rx="19" ry="31" transform="rotate(240)"/>
+              <ellipse cy="-18" rx="19" ry="31" transform="rotate(300)"/>
+            </g>
+            <circle r="20" fill="url(#creamRose)"/>
+            <path d="M-10 2 Q-12 -13 0 -17 Q12 -12 9 2 Q2 11 -10 2"
+                  fill="#c68e78"/>
+            <path d="M-5 -2 Q-2 -10 5 -9"
+                  fill="none" stroke="#fff4df" stroke-width="3"/>
+          </g>
+
+          <!-- ROSE 3 -->
+          <g class="rose rose-three" transform="translate(315 110)">
+            <g fill="#a94058">
+              <ellipse cy="-17" rx="18" ry="29"/>
+              <ellipse cy="-17" rx="18" ry="29" transform="rotate(60)"/>
+              <ellipse cy="-17" rx="18" ry="29" transform="rotate(120)"/>
+              <ellipse cy="-17" rx="18" ry="29" transform="rotate(180)"/>
+              <ellipse cy="-17" rx="18" ry="29" transform="rotate(240)"/>
+              <ellipse cy="-17" rx="18" ry="29" transform="rotate(300)"/>
+            </g>
+            <circle r="19" fill="url(#rose)"/>
+            <path d="M-9 2 Q-13 -13 0 -17 Q13 -12 8 1 Q3 10 -9 2"
+                  fill="#822f43"/>
+            <path d="M-5 -2 Q-2 -10 5 -9"
+                  fill="none" stroke="#f8b4bc" stroke-width="3"/>
+          </g>
+
+          <!-- ROSE 4 -->
+          <g class="rose rose-four" transform="translate(160 160) scale(.72)">
+            <g fill="#e9a3a9">
+              <ellipse cy="-17" rx="17" ry="28"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(60)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(120)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(180)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(240)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(300)"/>
+            </g>
+            <circle r="17" fill="url(#rose)"/>
+          </g>
+
+          <!-- ROSE 5 -->
+          <g class="rose rose-five" transform="translate(265 165) scale(.72)">
+            <g fill="#f1c5ae">
+              <ellipse cy="-17" rx="17" ry="28"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(60)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(120)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(180)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(240)"/>
+              <ellipse cy="-17" rx="17" ry="28" transform="rotate(300)"/>
+            </g>
+            <circle r="17" fill="url(#creamRose)"/>
+          </g>
+
+          <!-- WRAPPER -->
+          <path d="M115 235 Q205 270 305 235
+                   L265 365 Q205 385 155 365 Z"
+                fill="url(#wrap)" stroke="#b8955c" stroke-width="2"/>
+
+          <path d="M115 235 Q205 295 305 235"
+                fill="none" stroke="#fff4d8" stroke-width="5"/>
+
+          <path d="M205 275 L205 370"
+                stroke="#b8955c" stroke-width="2" opacity=".5"/>
+
+          <!-- RIBBON -->
+          <path d="M205 315 Q170 285 160 315 Q175 340 205 325"
+                fill="#963e43" stroke="#79323b" stroke-width="2"/>
+          <path d="M205 315 Q240 285 250 315 Q235 340 205 325"
+                fill="#b95661" stroke="#79323b" stroke-width="2"/>
+          <circle cx="205" cy="318" r="8" fill="#e6c37e"/>
+
+        </svg>
+      </div>
+
+      <p class="flower-note">
+        These flowers are for you. 🌸 I hope they remind you how special you are. I may not be able to give you real flowers right now, but I hope this little gift makes you smile.
+      </p>
+
+      <div class="flower-tags">
+        <span>you are special ♡</span>
+        <span>just because</span>
+        <span>sending love</span>
+      </div>
+    </div>
+
+    <div class="nav-row">
+      <button class="soft-button" data-next="galleryScreen">← Back</button>
+      <button class="pink-button" data-next="mailScreen">Next ∆</button>
+    </div>
+  </section>
+
+  <!-- ENVELOPE -->
+  <section class="screen" id="mailScreen">
+    <p class="tiny-label">a message awaits</p>
+    <h1 class="section-title">A Letter for You</h1>
+    <p class="sub">Tap the envelope to reveal a little surprise.</p>
+
+    <button class="envelope" id="openLetter" aria-label="Open letter">
+      <span class="letter-heart">♡</span>
+      <span class="envelope-flap"></span>
+    </button>
+
+    <div class="nav-row">
+      <button class="soft-button" data-next="flowersScreen">← Back</button>
+      <button class="pink-button" data-next="letterScreen">Read My Letter ♡</button>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="screen" id="letterScreen">
+    <article class="letter-paper">
+      <p class="letter-date">A note, just for you</p>
+      <h1>Dear <span data-name>My favorite person</span>,</h1>
+
+      <p id="personalMessage">
+        I made this little website to remind you how special you are to me.
+        Thank you for all the memories, the laughter, and the little moments
+        that mean so much. I hope this brings a smile to your face.
+        Here's to making many more memories together.
+      </p>
+
+      <p class="signoff">
+        With love,<br>
+        <strong><span data-from>Your person</span> ♡</strong>
+      </p>
+    </article>
+
+    <div class="nav-row">
+      <button class="soft-button" data-next="mailScreen">← Back</button>
+      <button class="pink-button" data-next="surpriseScreen">Back to Menu ♡</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- BACKGROUND CHRISTMAS MUSIC -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="music/christmas.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
